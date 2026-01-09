@@ -1,0 +1,27 @@
+deepseek: 
+ 	- **Key Decision**: Alliances agreed on the preservation and maintenance of peace between the United States and Japan until 1945.  
+- **Actions Taken**: Discussed efforts to protect civilization from Japanese forces, particularly in areas like Pearl Harbor, which led them to Tokyo Bay (Tokyo).  
+- **Relevant Review**: The decision was not just on Japan but also the importance of focusing on the long-term and international aspects of peace, especially in protecting human rights and fostering democracy.  
+- **Actions Taken Again**: Emphasized that it is not only Japan that should give up but everyone is important to this cause.  
+- **Summary of Review**: Discussed the balance between immediate and long-term effects, focusing on protecting the future of civilization through peaceful means and enduring principles like individual freedom and dignity.
+
+-------------------qwen: 
+	- **Key decisions**: The Japanese surrendered, marking the end of a major conflict.  
+- **Actions taken**: Reforms were implemented to preserve peace, including efforts to maintain international cooperation and address the war's aftermath.  
+- **Reviews**: Ongoing reviews of peace efforts and sacrifices made by the US and allies to ensure long-term stability.
+
+---------------Gpt oss: 
+	**Key Decisions Made**  
+- Acceptance of Japan’s unconditional surrender on board the USS Missouri.  
+- Commencement of post‑war rebuilding and security efforts in Asia.  
+- Declaration of V‑J Day as a commemorative day for future generations.
+
+**Actions Taken**  
+- Presentation of the surrender documents to American and Allied leaders.  
+- Public addressing of the U.S. and global audience at the battleship.  
+- Allocation of resources to honor wartime sacrifices and to prepare for peacetime reconstruction.
+
+**Reviews of Actions Taken**  
+- Acknowledgement that victory was achieved through combined military, industrial, and humanitarian efforts by the United States and its allies.  
+- Reflection on the sacrifices of soldiers, civilians, and partners, stressing that the win must be used wisely to honor those lost.  
+- Emphasis on the enduring values of liberty, faith, and perseverance that enabled the triumph and will guide the nation’s future peace and security initiatives.

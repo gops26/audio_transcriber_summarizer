@@ -1,0 +1,8 @@
+[2026-01-08 18:06:29,766] 1025 httpx INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny/revision/main "HTTP/1.1 200 OK"
+[2026-01-08 18:06:30,290] 84 uvicorn.error INFO Started server process [33516]
+[2026-01-08 18:06:30,291] 48 uvicorn.error INFO Waiting for application startup.
+[2026-01-08 18:06:30,292] 62 uvicorn.error INFO Application startup complete.
+[2026-01-08 18:06:34,987] 264 uvicorn.error INFO Shutting down
+[2026-01-08 18:06:35,097] 67 uvicorn.error INFO Waiting for application shutdown.
+[2026-01-08 18:06:35,101] 76 uvicorn.error INFO Application shutdown complete.
+[2026-01-08 18:06:35,106] 94 uvicorn.error INFO Finished server process [33516]
